@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Be My Valentine 💘</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="wrap">
+    <section class="card" aria-label="Valentine card">
+      <div class="top">
+        <div class="hearts" aria-hidden="true">
+          <span>💗</span><span>💖</span><span>💞</span>
+        </div>
+
+        <div class="bear" aria-hidden="true">🧸</div>
+        <h1>Sazedah, will you be my Valentine?</h1>
+        <p class="sub">I promise lots of love, snacks, kisses and the entire world.</p>
+      </div>
+
+      <div class="buttons">
+        <button class="btn yes-button" type="button" onclick="handleYesClick()">
+          YESS 💘
+        </button>
+
+        <button class="btn no-button" type="button" onclick="handleNoClick()">
+          Nope
+        </button>
+      </div>
+
+      <p class="hint" id="hint">Tip: if you say no… the “Yes” gets stronger 🤭</p>
+    </section>
+
+    <!-- Cute success screen -->
+    <section class="card hidden" id="yesScreen" aria-label="Yes screen">
+      <div class="top">
+        <div class="hearts" aria-hidden="true">
+          <span>💗</span><span>💖</span><span>💞</span>
+        </div>
+
+        <div class="bear" aria-hidden="true">💝</div>
+        <h1>YAYYY!!</h1>
+        <p class="sub">You made me the luckiest man alive.</p>
+
+        <div class="details">
+          <p><strong>Who:</strong> Sazedah + Matias</p>
+          <p><strong>Plan:</strong> Movie Marathon</p>
+          <p><strong>Required:</strong> Bring your best snacks and ofc, LOVE!</p>
+        </div>
+
+        <button class="btn yes-button" type="button" onclick="restart()">
+          Replay 💞
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
